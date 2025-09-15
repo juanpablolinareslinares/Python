@@ -17,3 +17,7 @@ print(resultado)
 texto = "Este es el texto de Federico"
 resultado = texto.split()
 print(resultado)
+
+texto = "Este es el texto de Federico"
+resultado = texto.split("e")
+print(resultado)
